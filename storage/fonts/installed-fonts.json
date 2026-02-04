@@ -1,0 +1,34 @@
+{
+    "poppins": {
+        "200": "\/var\/www\/html\/public_html\/inventory_system\/storage\/fonts\/poppins_200_f0c4c619f3dddc06fced5a0b2a519393",
+        "300": "\/var\/www\/html\/public_html\/inventory_system\/storage\/fonts\/poppins_300_096c67f2c401b5adcfb85ef3657d93a5",
+        "normal": "\/var\/www\/html\/public_html\/inventory_system\/storage\/fonts\/poppins_normal_6862830f0e4f47c0d95b160502b4acb1",
+        "600": "\/var\/www\/html\/public_html\/inventory_system\/storage\/fonts\/poppins_600_deda90b30d59260cec8c11c0fbe8cbd6",
+        "bold": "\/var\/www\/html\/public_html\/inventory_system\/storage\/fonts\/poppins_bold_28ba70a191b1bcf188aff96471a4e35e",
+        "800": "poppins_800_37a8ad1a2653555cc285166885ae38f0"
+    },
+    "font awesome\\ 5 brands": {
+        "normal": "font_awesome__5_brands_normal_92c3b9ac7fe6cdef7b03c6ec28737444"
+    },
+    "font awesome\\ 5 free": {
+        "normal": "\/var\/www\/html\/public_html\/inventory_system\/storage\/fonts\/font_awesome__5_free_normal_88c1af7c4c5e3f312c3ccc9fd25bceaa",
+        "900": "font_awesome__5_free_900_d2d1cb55749accad36c573fd6f5ae5fd"
+    },
+    "font awesome 6 brands": {
+        "normal": "font_awesome_6_brands_normal_ba95da0e0ed26cb50aa2f3bfa6de4224"
+    },
+    "font awesome 6 free": {
+        "normal": "\/var\/www\/html\/public_html\/inventory_system\/storage\/fonts\/font_awesome_6_free_normal_d14e05f732166b536c9f3e3c128da324",
+        "900": "font_awesome_6_free_900_fc6b653d35d5d856773a176618f15b8a"
+    },
+    "font awesome 5 brands": {
+        "normal": "font_awesome_5_brands_normal_0965306254e651c4fc55a573f095a20a"
+    },
+    "font awesome 5 free": {
+        "900": "font_awesome_5_free_900_106f6c410012f6514e2db52695864c8b",
+        "normal": "\/var\/www\/html\/public_html\/inventory_system\/storage\/fonts\/font_awesome_5_free_normal_f3fd30edb4a6b2df49848fb51b64e128"
+    },
+    "fontawesome": {
+        "normal": "fontawesome_normal_e1a313ca83905f53a32ee29693775520"
+    }
+}
